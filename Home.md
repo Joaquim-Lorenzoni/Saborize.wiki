@@ -1,3 +1,5 @@
-Welcome to the Saborize wiki!
+Bem vindo(a) à wiki do Saborize!
 
-[test page](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/test)
+Links para as páginas da documentação do projeto:
+
+[]()
