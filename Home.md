@@ -1,5 +1,7 @@
-Bem vindo(a) à wiki do Saborize!
+# Bem vindo(a) à wiki do Saborize!
 
-Links para as páginas da documentação do projeto:
+Essa página é a home da nossa documentação, onde encontram-se os links para as partes dela.
+
+## Links:
 
 [Visão geral do projeto](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/Vis%C3%A3o-Geral-do-Projeto)
