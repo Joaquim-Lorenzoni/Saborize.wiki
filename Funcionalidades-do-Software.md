@@ -1,14 +1,16 @@
-Descrição Detalhada das Funcionalidades: Explicação de
-cada funcionalidade do software, incluindo casos de uso.
+# Descrição das Funcionalidades: Explicação de cada funcionalidade do software, incluindo casos de uso.
 
-Requisitos Funcionais: Quais requisitos funcionais o
-software atende.
+**Requisitos Funcionais:**
 
-Diagrama de Caso de Uso: Diagrama descrevendo as
-interações dos usuários com o sistema.
+- O sistema deve permitir que os usuários façam **login** com email e senha.
 
-Exemplo: cada funcionalidade como "Criar Tarefa",
-"Atribuir Tarefa", "Verificar Progresso" deve ser descrita
-com detalhes. Um diagrama de caso de uso pode mostrar
-como um usuário interage com o sistema para criar uma
-tarefa.
+- O usuário deve poder **assinar um plano de cupons**, inserindo o plano desejado no carrinho e, após isso, efetuar a compra.
+
+- O usuário deve poder **pesquisar** por restaurantes e cupons e receber uma **lista relacionada** a sua pesquisa.
+
+- O usuário administrador deve poder **cadastrar** os planos, editar a sua descrição, preço, título e imagem.
+
+
+**Diagrama de Caso de Uso:**
+
+![Diagrama de caso de uso](https://github.com/user-attachments/assets/16ebb8e2-24d6-4ef2-aeb3-6f123bbd4f56)
