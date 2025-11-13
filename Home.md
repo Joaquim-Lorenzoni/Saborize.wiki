@@ -5,3 +5,5 @@ Essa página é a home da nossa documentação, onde encontram-se os links para 
 ## Links:
 
 [Visão geral do projeto](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/Vis%C3%A3o-Geral-do-Projeto)
+
+[Funcionalidades do software](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/Funcionalidades-do-Software)
