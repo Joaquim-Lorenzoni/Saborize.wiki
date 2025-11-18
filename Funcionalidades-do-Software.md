@@ -1,6 +1,3 @@
-# Descrição das Funcionalidades:
-- Explicação de cada funcionalidade do software, incluindo casos de uso.
-
 ## Requisitos Funcionais:
 
 - O sistema deve permitir que os usuários façam **login** com email e senha.
