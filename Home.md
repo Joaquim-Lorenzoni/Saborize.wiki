@@ -9,3 +9,5 @@ Essa página é a home da nossa documentação, onde encontram-se os links para 
 [Funcionalidades do software](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/Funcionalidades-do-Software)
 
 [Changelog](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/Changelog)
+
+[APIs e Integrações](https://github.com/Joaquim-Lorenzoni/Saborize/wiki/APIs-e-Integra%C3%A7%C3%B5es)
