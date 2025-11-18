@@ -14,10 +14,10 @@ backend, e os serviços de banco de dados, além de
 detalhes sobre o uso do Node.js no backend e React.js no
 frontend.
 
-# 🏗️ Arquitetura do Sistema
+# Arquitetura do Sistema
 O sistema Saborize foi desenvolvido utilizando uma arquitetura baseada em Microservices, garantindo escalabilidade, desacoplamento e facilidade de manutenção. A comunicação entre os serviços é majoritariamente síncrona via REST (OpenFeign), centralizada por um API Gateway.
 
-# 📊 Diagrama de Arquitetura
+# Diagrama de Arquitetura
 Abaixo, o diagrama ilustra o fluxo de comunicação entre o Front-end, o Gateway e os Microserviços internos, bem como a integração com APIs externas e Bancos de Dados.
 
 ## Snippet de código
