@@ -14,15 +14,13 @@ backend, e os serviços de banco de dados, além de
 detalhes sobre o uso do Node.js no backend e React.js no
 frontend.
 
-🏗️ Arquitetura do Sistema
+# 🏗️ Arquitetura do Sistema
 O sistema Saborize foi desenvolvido utilizando uma arquitetura baseada em Microservices, garantindo escalabilidade, desacoplamento e facilidade de manutenção. A comunicação entre os serviços é majoritariamente síncrona via REST (OpenFeign), centralizada por um API Gateway.
 
-📊 Diagrama de Arquitetura
+# 📊 Diagrama de Arquitetura
 Abaixo, o diagrama ilustra o fluxo de comunicação entre o Front-end, o Gateway e os Microserviços internos, bem como a integração com APIs externas e Bancos de Dados.
 
-Snippet de código
-
-graph TD
+## Snippet de código
 
     %% Atores Externos
     User((Usuário/Admin))
@@ -79,30 +77,31 @@ graph TD
     Order -.->|Registra| Eureka
     Currency -.->|Registra| Eureka
     Gateway -.->|Busca Rotas| Eureka
-🧩 Componentes do Sistema
+
+# 🧩 Componentes do Sistema
 O backend é composto pelos seguintes serviços independentes:
 
-1. API Gateway (gateway-service)
+## 1. API Gateway (gateway-service)
 Função: Atua como a única porta de entrada para o sistema.
 
-Responsabilidades:
+### Responsabilidades:
 
 Roteamento inteligente de requisições para os microserviços corretos.
 
 Segurança: Filtro global (AuthFilter) que intercepta requisições, valida o Token JWT e injeta o contexto do usuário (ID, Email) nos headers antes de encaminhar para os serviços internos.
 
-2. Service Discovery (discovery-service)
+## 2. Service Discovery (discovery-service)
 Tecnologia: Netflix Eureka Server.
 
 Função: Mantém um registro dinâmico de todas as instâncias de microserviços ativas, permitindo que o Gateway e outros serviços encontrem uns aos outros sem hardcode de URLs.
 
-3. Config Service (config-service)
+## 3. Config Service (config-service)
 Função: Centraliza as configurações (application.properties) de todos os microserviços, permitindo alterações de configuração sem necessidade de recompilar o código.
 
-4. Auth Service (auth-service)
+## 4. Auth Service (auth-service)
 Função: Gerenciamento de identidade e acesso.
 
-Responsabilidades:
+### Responsabilidades:
 
 Cadastro e Login de usuários (Clientes e Admins).
 
@@ -110,10 +109,10 @@ Geração e assinatura de tokens JWT.
 
 Gestão de perfil e preferências do usuário (ex: moeda favorita, tema).
 
-5. Product Service (product-service)
+## 5. Product Service (product-service)
 Função: Catálogo de planos de assinatura e estabelecimentos.
 
-Responsabilidades:
+### Responsabilidades:
 
 CRUD de Planos ("Produtos") e Restaurantes parceiros.
 
@@ -121,10 +120,10 @@ Associação lógica entre Planos e Restaurantes (relação Many-to-Many).
 
 Integração com o currency-service para exibir preços convertidos conforme a preferência do usuário.
 
-6. Order Service (order-service)
+## 6. Order Service (order-service)
 Função: Gestão de vendas e assinaturas.
 
-Responsabilidades:
+### Responsabilidades:
 
 Processamento de checkout ("Assinar um plano").
 
@@ -132,19 +131,19 @@ Histórico de assinaturas do usuário ("Meus Cupons").
 
 Armazenamento do preço histórico no momento da compra.
 
-7. Currency Service (currency-service)
+## 7. Currency Service (currency-service)
 Função: Utilitário de conversão monetária.
 
-Responsabilidades:
+### Responsabilidades:
 
 Consumo da API externa do Banco Central do Brasil (BCB) para obter cotações em tempo real.
 
 Implementação de Cache e Fallback (Resilience4j) para garantir alta disponibilidade mesmo se a API externa falhar.
 
-🛠️ Tecnologias Utilizadas
+# 🛠️ Tecnologias Utilizadas
 A stack tecnológica foi escolhida visando robustez, escalabilidade e conformidade com padrões de mercado.
 
-Backend & Middleware:
+## Backend & Middleware:
 
 Linguagem: Java 21
 
@@ -158,21 +157,21 @@ Resiliência: Resilience4j (Circuit Breaker)
 
 Cache: Caffeine Cache
 
-Banco de Dados:
+## Banco de Dados:
 
-SGBD: PostgreSQL
+**SGBD**: PostgreSQL
 
-Versionamento de Banco: Flyway Migration
+**Versionamento de Banco**: Flyway Migration
 
-ORM: Hibernate / Spring Data JPA
+**ORM**: Hibernate / Spring Data JPA
 
-Frontend:
+## Frontend:
 
 Framework: React Native (Expo)
 
 Linguagem: JavaScript/TypeScript
 
-Ferramentas de Desenvolvimento:
+## Ferramentas de Desenvolvimento:
 
 IDE: Eclipse / VS Code
 
