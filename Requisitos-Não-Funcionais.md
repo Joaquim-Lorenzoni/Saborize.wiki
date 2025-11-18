@@ -1,4 +1,6 @@
-Performance: Tempo de resposta esperado e benchmarks de desempenho.
+# Requisitos não funcionais
+
+## Performance: Tempo de resposta esperado e benchmarks de desempenho.
 
 ## Segurança: Medidas de segurança implementadas, como autenticação e criptografia.
 
@@ -61,10 +63,10 @@ Como o JWT se aplica em nosso aplicativo:
 
 - Cada senha é armazenada com salt, dificultando ataques de força bruta ou rainbow tables.
 
-Escalabilidade: Como o sistema está preparado para lidar
+## Escalabilidade: Como o sistema está preparado para lidar
 com o aumento de carga e usuários.
 
-Usabilidade: Aspectos de design que tornam o software
+## Usabilidade: Aspectos de design que tornam o software
 fácil de usar.
 
 Exemplo: este capítulo pode descrever que o sistema deve
