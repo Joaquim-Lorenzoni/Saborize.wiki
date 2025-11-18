@@ -25,7 +25,7 @@ _**URL: POST /auth/signup**_
 
 
 
-Descrição: Cria um novo usuário (Cliente padrão).
+**Descrição**: Cria um novo usuário (Cliente padrão).
 
 cURL:
 
@@ -44,7 +44,7 @@ curl -X POST http://localhost:8765/auth/signup \
 
 _**URL: POST /auth/signin**_
 
-Descrição: Autentica o usuário e retorna o Token JWT necessário para as outras requisições.
+**Descrição**: Autentica o usuário e retorna o Token JWT necessário para as outras requisições.
 
 cURL:
 
@@ -63,7 +63,7 @@ _**URL: PUT /ws/users/me/preferences**_
 
 Autenticação: Necessária.
 
-Descrição: Atualiza as configurações do app (Tema, Notificações e Moeda Preferida).
+**Descrição**: Atualiza as configurações do app (Tema, Notificações e Moeda Preferida).
 
 cURL:
 
@@ -100,7 +100,7 @@ _**URL: POST /ws/products**_
 
 Autenticação: Necessária (Requer usuário Admin).
 
-Descrição: Cria um novo plano de assinatura.
+**Descrição**: Cria um novo plano de assinatura.
 
 cURL:
 
@@ -123,7 +123,7 @@ URL: POST /ws/restaurants
 
 Autenticação: Necessária (Admin).
 
-Descrição: Cadastra um estabelecimento parceiro.
+**Descrição**: Cadastra um estabelecimento parceiro.
 
 cURL:
 
@@ -140,7 +140,7 @@ _**URL: POST /ws/products/{idPlano}/restaurants/{idRestaurante}**_
 
 Autenticação: Necessária (Admin).
 
-Descrição: Define que um plano é aceito em determinado restaurante.
+**Descrição**: Define que um plano é aceito em determinado restaurante.
 
 cURL:
 
@@ -153,19 +153,19 @@ curl -X POST http://localhost:8765/ws/products/1/restaurants/15 \
 
 ### Remover Restaurante de um Plano (Admin)
 
-URL: DELETE /ws/products/{idPlano}/restaurants/{idRestaurante}
+_**URL: DELETE /ws/products/{idPlano}/restaurants/{idRestaurante}**_
 
-Descrição: Remove a associação.
+**Descrição**: Remove a associação.
 
 ## 5. Assinaturas e Pedidos (order-service)
 
 ### Realizar Assinatura (Checkout)
 
-URL: POST /ws/orders
+_**URL: POST /ws/orders**_
 
 Autenticação: Necessária.
 
-Descrição: O usuário compra um plano. O backend registra o preço histórico da compra.
+**Descrição**: O usuário compra um plano. O backend registra o preço histórico da compra.
 
 cURL:
 
@@ -182,7 +182,7 @@ curl -X POST http://localhost:8765/ws/orders \
 
 ### Minhas Assinaturas
 
-URL: GET /ws/orders/{moeda}
+_**URL: GET /ws/orders/{moeda}**_
 
 Autenticação: Necessária.
 
