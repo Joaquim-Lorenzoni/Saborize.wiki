@@ -1,5 +1,3 @@
-# Requisitos não funcionais
-
 ## Performance: Tempo de resposta esperado e benchmarks de desempenho.
 
 ## Segurança: Medidas de segurança implementadas, como autenticação e criptografia.
