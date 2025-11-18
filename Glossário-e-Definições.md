@@ -1,5 +1,3 @@
-# Glossário
-
 ## Termos Técnicos
 
 ### API (Application Programming Interface)
