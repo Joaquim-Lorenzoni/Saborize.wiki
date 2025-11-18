@@ -1,9 +1,9 @@
-# 🔌 APIs e Integrações
+# APIs e Integrações
 Esta seção documenta os endpoints disponíveis na arquitetura de microservices do projeto Saborize.
 
 Nota Importante: Todas as requisições devem ser feitas através do API Gateway (Porta 8765). Não chame os microserviços diretamente.
 
-# 🔐 Autenticação
+# Autenticação
 A API utiliza JWT (JSON Web Token) para proteger rotas sensíveis (iniciadas por /ws/). Para acessar essas rotas, é necessário enviar o cabeçalho Authorization com o prefixo Bearer.
 
 ### Formato do Header:
@@ -13,7 +13,7 @@ HTTP
 Authorization: Bearer <_token_>
 
 
-# 📚 Lista de Endpoints e Exemplos
+# Lista de Endpoints e Exemplos
 Abaixo estão os principais fluxos de uso da aplicação.
 
 ## 1. Autenticação e Cadastro (auth-service)
