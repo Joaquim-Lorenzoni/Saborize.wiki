@@ -78,7 +78,7 @@ Abaixo, o diagrama ilustra o fluxo de comunicação entre o Front-end, o Gateway
     Currency -.->|Registra| Eureka
     Gateway -.->|Busca Rotas| Eureka
 
-# 🧩 Componentes do Sistema
+# Componentes do Sistema
 O backend é composto pelos seguintes serviços independentes:
 
 ## 1. API Gateway (gateway-service)
