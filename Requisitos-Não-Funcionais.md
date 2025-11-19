@@ -1,8 +1,30 @@
-## Performance: Tempo de resposta esperado e benchmarks de desempenho.
+# Performance: Tempo de resposta esperado e benchmarks de desempenho.
 
-## Segurança: Medidas de segurança implementadas, como autenticação e criptografia.
+O sistema foi projetado para garantir baixa latência e alta disponibilidade, utilizando estratégias de cache e padrões de resiliência.
 
-### Auth-Service
+## Estratégia de Caching:
+
+Utilizamos a biblioteca Caffeine (implementada no currency-service e product-service) para armazenar dados frequentemente acessados em memória RAM.
+
+Isso reduz drasticamente o tempo de resposta para consultas repetitivas (ex: listagem de planos e cotação de moedas), evitando chamadas desnecessárias ao banco de dados ou APIs externas.
+
+## Resiliência e Falhas (Circuit Breaker):
+
+Implementamos o padrão Circuit Breaker com Resilience4j.
+
+Caso um serviço externo (como a API do Banco Central) ou interno esteja lento ou indisponível, o sistema aciona um método de fallback imediato, retornando uma resposta padrão ou armazenada em cache, garantindo que o usuário não fique "travado" esperando uma resposta que vai falhar (Timeouts controlados).
+
+## Benchmarks Esperados:
+
+Rotas com Cache (ex: Catálogo): Tempo de resposta esperado < 50ms.
+
+Rotas Transacionais (ex: Checkout): Tempo de resposta esperado < 500ms.
+
+Conversão de Moeda: Processamento instantâneo via cache local, eliminando a latência de rede externa na maioria das requisições.
+
+# Segurança: Medidas de segurança implementadas, como autenticação e criptografia.
+
+## Auth-Service
 
 O Auth-Service atua como o ponto central de segurança da aplicação. Ele é responsável por:
 
@@ -16,7 +38,7 @@ O Auth-Service atua como o ponto central de segurança da aplicação. Ele é re
 
 Essa separação em um serviço dedicado aumenta a segurança ao isolar a lógica crítica da aplicação.
 
-### Uso de DTO (Data Transfer Object) na Validação de Dados
+## Uso de DTO (Data Transfer Object) na Validação de Dados
 
 O projeto utiliza DTOs para controlar e validar os dados recebidos e enviados pelo backend.
 
@@ -34,7 +56,7 @@ Funções do DTO no contexto de segurança:
 
 Exemplo: no processo de login, o DTO garante que apenas email e senha sejam recebidos, bloqueando qualquer dado adicional enviado de forma mal-intencionada.
 
-### Autenticação e Autorização com JWT (JSON Web Token)
+## Autenticação e Autorização com JWT (JSON Web Token)
 
 A autenticação da aplicação é feita por meio de JWT, um padrão seguro e amplamente utilizado em APIs REST.
 
@@ -49,7 +71,7 @@ Como o JWT se aplica em nosso aplicativo:
 - O Auth-Service valida a assinatura e a expiração do token antes de liberar o acesso.
 
 
-### Criptografia das Senhas
+## Criptografia das Senhas
 
 - Senhas nunca são armazenadas em texto puro no banco de dados.
 
@@ -61,11 +83,29 @@ Como o JWT se aplica em nosso aplicativo:
 
 - Cada senha é armazenada com salt, dificultando ataques de força bruta ou rainbow tables.
 
-## Escalabilidade: Como o sistema está preparado para lidar
-com o aumento de carga e usuários.
+# Escalabilidade: Como o sistema está preparado para lidar com o aumento de carga e usuários.
 
-## Usabilidade: Aspectos de design que tornam o software
-fácil de usar.
+A arquitetura de Microservices foi escolhida especificamente para permitir que o Saborize cresça horizontalmente conforme a demanda de usuários aumenta.
+
+## Escalabilidade Horizontal Independente:
+
+Como os serviços são desacoplados (Auth, Product, Order), é possível escalar apenas os componentes que estão sob maior carga.
+
+Exemplo: Em um dia de Black Friday, podemos subir 10 novas instâncias do order-service para processar vendas, sem precisar gastar recursos duplicando o auth-service.
+
+### Service Discovery (Eureka):
+
+O uso do Netflix Eureka Server permite que novas instâncias de serviços sejam adicionadas dinamicamente à infraestrutura. O API Gateway reconhece automaticamente as novas instâncias sem necessidade de reinicialização ou reconfiguração manual.
+
+### Arquitetura Stateless (Sem Estado):
+
+O uso de JWT para autenticação torna a aplicação stateless. Isso significa que qualquer instância do serviço pode atender a qualquer usuário, pois a validação do token não depende de uma sessão presa na memória do servidor. Isso é fundamental para permitir o balanceamento de carga eficiente.
+
+### Separação de Dados:
+
+Cada microserviço possui seu próprio banco de dados (db_auth, db_product, db_order). Isso distribui a carga de I/O (leitura e escrita), evitando que um único banco de dados centralizado se torne o gargalo do sistema.
+
+# Usabilidade: Aspectos de design que tornam o software fácil de usar.
 
 Exemplo: este capítulo pode descrever que o sistema deve
 suportar até 10.000 usuários simultâneos, garantir que os
