@@ -140,7 +140,7 @@ Consumo da API externa do Banco Central do Brasil (BCB) para obter cotações em
 
 Implementação de Cache e Fallback (Resilience4j) para garantir alta disponibilidade mesmo se a API externa falhar.
 
-# 🛠️ Tecnologias Utilizadas
+# Tecnologias Utilizadas
 A stack tecnológica foi escolhida visando robustez, escalabilidade e conformidade com padrões de mercado.
 
 ## Backend & Middleware:
