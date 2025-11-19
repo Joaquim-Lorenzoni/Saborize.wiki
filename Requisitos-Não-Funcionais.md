@@ -1,4 +1,4 @@
-# Performance: Tempo de resposta esperado e benchmarks de desempenho.
+# Performance
 
 O sistema foi projetado para garantir baixa latência e alta disponibilidade, utilizando estratégias de cache e padrões de resiliência.
 
@@ -22,7 +22,7 @@ Rotas Transacionais (ex: Checkout): Tempo de resposta esperado < 500ms.
 
 Conversão de Moeda: Processamento instantâneo via cache local, eliminando a latência de rede externa na maioria das requisições.
 
-# Segurança: Medidas de segurança implementadas, como autenticação e criptografia.
+# Segurança
 
 ## Auth-Service
 
@@ -83,7 +83,7 @@ Como o JWT se aplica em nosso aplicativo:
 
 - Cada senha é armazenada com salt, dificultando ataques de força bruta ou rainbow tables.
 
-# Escalabilidade: Como o sistema está preparado para lidar com o aumento de carga e usuários.
+# Escalabilidade
 
 A arquitetura de Microservices foi escolhida especificamente para permitir que o Saborize cresça horizontalmente conforme a demanda de usuários aumenta.
 
@@ -105,10 +105,12 @@ O uso de JWT para autenticação torna a aplicação stateless. Isso significa q
 
 Cada microserviço possui seu próprio banco de dados (db_auth, db_product, db_order). Isso distribui a carga de I/O (leitura e escrita), evitando que um único banco de dados centralizado se torne o gargalo do sistema.
 
-# Usabilidade: Aspectos de design que tornam o software fácil de usar.
+# Usabilidade
 
-Exemplo: este capítulo pode descrever que o sistema deve
-suportar até 10.000 usuários simultâneos, garantir que os
-dados estejam protegidos com criptografia AES-256, e que
-o tempo de resposta para uma solicitação de tarefa não
-deve exceder 1 segundo.
+Nosso aplicativo tem um público alvo muito amplo, desde jovens até pessoas mais velhas. Dessa forma, precisamos de um sistema que seja simples, objetivo e claro em sua usabilidade. Dentre as características principais de nossa interface estão:
+
+- Abordagem minimalista, evitando elementos visuais desnecessários que possam gerar confusão.
+- Fluxos e padrões já conhecidos por usuários frequentes de aplicativos, facilitando a compreensão e reduzindo o esforço necessário para navegar pelo sistema.
+- Clareza das informações, ícones, comandos e organização adequada dos elementos na interface.
+
+Tendo como o objetivo deixar a navegação a mais fluida e clara possível para nossos usuários.
