@@ -1,7 +1,8 @@
 # Instalação, Configuração e Execução do Sistema
-Este documento descreve todos os pré-requisitos, passos de instalação e configurações necessárias para e---
+Este documento descreve todos os pré-requisitos, passos de instalação e configurações necessárias.
 ## 1 Pré-requisitos
-Antes de iniciar a instalação, certifique-se de que o ambiente possui os seguintes softwares, ferramenta### ■ Ferramentas Gerais
+Antes de iniciar a instalação, certifique-se de que o ambiente possui os seguintes softwares e ferramentas. 
+### Ferramentas Gerais
 - **Git** (para clonar os repositórios)
 - **Java 21 (JDK 21)**
 - **Node.js 18+**
