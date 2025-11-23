@@ -1,4 +1,4 @@
-## Guia do usuário com capturas de tela exemplificadoras
+## Guia de uso com capturas de tela
 
 - A primeira tela do nosso aplicativo é a de login. Nela o usuário terá de fazer login em sua conta ou criar uma, dessa forma, tendo o botão de "Entrar", para acessar uma conta existente, e o de "Cadastre-se", para criar uma do zero.
 
