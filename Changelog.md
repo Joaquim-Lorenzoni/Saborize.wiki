@@ -74,3 +74,60 @@
 - Projeto **Maven** inicializado com a primeira Controller (`GreetingController`).  
 
 ---
+
+# Front-end
+
+## Versão 1.0
+
+### Criação e Estruturação inicial do projeto
+- Telas Básicas para prototipagem do Figma.
+- Navegação inicial.
+- inserção de dados mockados para prototipagem.
+
+## Versão 2.0
+
+### Reestilização das telas com total espelhamento ao Figma
+- componentes navbar e loadingoverlay criados.
+- Cores e estilos corrigido para melhor reprodução do produto UI/UX
+
+## Versão 3.0
+
+### Implementação completa dos serviços de API
+- Cada função documentada com parâmetros, retornos e fluxos.
+- Exemplos de uso e tratamento de erros específicos.
+- Integração com Context API.
+
+### Fluxos completos documentados
+- Fluxo de autenticação (inicialização, login, registro, logout).
+- Fluxo de conversão de moeda (seleção, atualização, sincronização).
+- Fluxo de checkout completo (adicionar, visualizar, finalizar).
+
+### Tratamento de erros HTTP
+- Interceptor de Response detalhado.
+- Mensagens por status code.
+- Tratamento especial para 401.
+- Logs e debug.
+
+### Proteção de rotas
+- Verificação de autenticação.
+- Verificação de admin.
+- Proteção de endpoints.
+
+### Sincronização de estado
+- Estratégia Local → Backend → Atualizar Local.
+- Sincronização ao iniciar app e ao fazer login.
+
+### Integração com Cloudinary
+- Processo de upload.
+- Integração na tela admin com estados e UI.
+- Configuração de variáveis de ambiente.
+
+### Correções e melhorias nas telas
+- Tela de busca: remoção de mocks, integração real, busca funcional.
+- Tela de cupons: remoção de seção, correção de título e valor.
+- Tela home: centralização e melhorias de carregamento.
+
+### Tratamento de erros
+- Tratamento silencioso de 401.
+- Fallbacks para valores padrão.
+- Correção do alerta durante logout.
